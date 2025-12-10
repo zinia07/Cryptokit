@@ -1,0 +1,83 @@
+[
+  {
+    "id": "1",
+    "nft_name": "Cosmic Voyager #001",
+    "image": "https://i.ibb.co.com/GQ4TryCz/f619e76fcdaa031f65ddaa69e57f8f4203e983e7.jpg",
+    "price": 0.55,
+    "available_quantity": 1,
+    "creator_name": "AetherArt",
+    "description": "The first piece in the 'Cosmic Voyager' collection, featuring a lone starship navigating an uncharted nebula. This rare digital painting captures the silent, breathtaking isolation of deep space exploration. A true collector's item for space enthusiasts and sci-fi fans. The detail in the star-field is stunning."
+  },
+  {
+    "id": "2",
+    "nft_name": "Pixel Punks Collection 3",
+    "image": "https://i.ibb.co.com/rKZsjB47/35fef123c3b825af5452cb62f40c60890cffe5db.jpg",
+    "price": 0.08,
+    "available_quantity": 120,
+    "creator_name": "RetroGen Studio",
+    "description": "A classic 8-bit style portrait, part of the popular Pixel Punks series. This edition features the 'Laser Eyes' trait, adding a vibrant glow to the profile. High quantity makes it accessible for new collectors. Own a piece of retro digital history with this iconic, blocky figure."
+  },
+  {
+    "id": "3",
+    "nft_name": "The Golden Dragon",
+    "image": "https://i.ibb.co.com/HmrzTRW/a6bcbec0c23b97cb209194a1d6efb8592b6bf65b.jpg",
+    "price": 2.1,
+    "available_quantity": 3,
+    "creator_name": "DracoMaster",
+    "description": "An animated, legendary piece depicting a majestic Golden Dragon in flight over a mountain range. The rich colors and fluid animation make this a sought-after 'Epic' tier collectible. Only three exist in the entire collection. Its scales shimmer with digital gold, symbolizing immense power."
+  },
+  {
+    "id": "4",
+    "nft_name": "Abstract Dreams V.4",
+    "image": "https://i.ibb.co.com/20zHpzz3/b39299b9a5a4b09911f3c85ea0edf3d180ab53fd.jpg",
+    "price": 0.15,
+    "available_quantity": 50,
+    "creator_name": "Lumiere_Digital",
+    "description": "Part of a generative art series, 'Abstract Dreams V.4' offers a calming loop of evolving shapes and colors. This piece is meant to be a relaxing visual experience, constantly shifting and revealing new patterns. Perfect for a digital gallery display or a tranquil atmosphere. A moment of zen on the blockchain."
+  },
+  {
+    "id": "5",
+    "nft_name": "CryptoKitten #990",
+    "image": "https://i.ibb.co.com/7MBkfrn/f166cb0d1d82c911725a1b7859bb24462ad121dd.jpg",
+    "price": 0.02,
+    "available_quantity": 400,
+    "creator_name": "FelineLabs",
+    "description": "A lovable CryptoKitten with the 'Diamond Collar' and 'Wink' traits. This is a common but charming NFT, ideal for starting your collection. Collectible cat art with verifiable scarcity on the blockchain. Its playful pose captures a delightful moment of digital pet ownership."
+  },
+  {
+    "id": "6",
+    "nft_name": "CryptoKitten #990",
+    "image": "https://i.ibb.co.com/7MBkfrn/f166cb0d1d82c911725a1b7859bb24462ad121dd.jpg",
+    "price": 0.02,
+    "available_quantity": 400,
+    "creator_name": "FelineLabs",
+    "description": "A lovable CryptoKitten with the 'Diamond Collar' and 'Wink' traits. This is a common but charming NFT, ideal for starting your collection. Collectible cat art with verifiable scarcity on the blockchain. Its playful pose captures a delightful moment of digital pet ownership."
+  },
+  {
+    "id": "7",
+    "nft_name": "CryptoKitten #990",
+    "image": "https://i.ibb.co.com/0yfrDhjb/cdb35fa39164a8d1745351111396c50a6aa84d40.jpg",
+    "price": 0.02,
+    "available_quantity": 400,
+    "creator_name": "FelineLabs",
+    "description": "A lovable CryptoKitten with the 'Diamond Collar' and 'Wink' traits. This is a common but charming NFT, ideal for starting your collection. Collectible cat art with verifiable scarcity on the blockchain. Its playful pose captures a delightful moment of digital pet ownership."
+  },
+  {
+  "id": "8",
+    "nft_name": "CryptoKitten #990",
+    "image": "https://i.ibb.co.com/hx22ZD1H/8dffd36daf42b5a360e3bcde38dd1d432b4fe48e.jpg",
+    "price": 0.02,
+    "available_quantity": 400,
+    "creator_name": "FelineLabs",
+    "description": "A lovable CryptoKitten with the 'Diamond Collar' and 'Wink' traits. This is a common but charming NFT, ideal for starting your collection. Collectible cat art with verifiable scarcity on the blockchain. Its playful pose captures a delightful moment of digital pet ownership."
+  }
+]
+
+
+
+
+
+
+
+
+
